@@ -1,0 +1,334 @@
+{
+  "common": {
+    "brand": "Zerno",
+    "tagline": "创意空间",
+    "city": "车里雅宾斯克",
+    "more": "了解更多",
+    "book": "预订",
+    "order": "下单",
+    "buy": "购票",
+    "submit": "提交",
+    "send": "发送",
+    "readMore": "阅读更多",
+    "viewAll": "查看全部",
+    "loading": "加载中…",
+    "success": "已发送",
+    "successDesc": "我们会尽快与您联系",
+    "close": "关闭",
+    "search": "搜索",
+    "share": "分享",
+    "perPerson": "每人",
+    "from": "起",
+    "duration": "时长",
+    "price": "价格",
+    "date": "日期",
+    "time": "时间",
+    "place": "地点",
+    "guests": "人数",
+    "name": "姓名",
+    "phone": "电话",
+    "email": "邮箱",
+    "comment": "留言",
+    "required": "必填",
+    "invalidEmail": "邮箱格式有误",
+    "invalidPhone": "电话格式有误"
+  },
+  "nav": {
+    "home": "首页",
+    "museum": "博物馆",
+    "restaurant": "餐厅",
+    "workshops": "工作坊",
+    "conference": "会议厅",
+    "events": "活动",
+    "about": "关于我们",
+    "contacts": "联系我们",
+    "account": "账户"
+  },
+  "footer": {
+    "about": "创意空间:谷物的故事与当代文化、美食与艺术在此相遇。",
+    "address": "车里雅宾斯克市基洛夫街88号",
+    "hours": "每日 10:00 — 23:00",
+    "rights": "© 2026 Zerno. 版权所有。",
+    "subscribeTitle": "订阅新闻",
+    "subscribePlaceholder": "您的邮箱",
+    "subscribe": "订阅",
+    "navigation": "导航",
+    "contactsTitle": "联系我们",
+    "follow": "关注我们"
+  },
+  "home": {
+    "hero": {
+      "slides": [
+        {
+          "eyebrow": "品味与意义的空间",
+          "title": "Zerno —\n文化栖息之地",
+          "subtitle": "车里雅宾斯克中心的博物馆、餐厅与工作坊",
+          "cta": "探索"
+        },
+        {
+          "eyebrow": "餐厅",
+          "title": "诚实面包\n的味道",
+          "subtitle": "南乌拉尔本地食材主厨料理",
+          "cta": "预订餐桌"
+        },
+        {
+          "eyebrow": "面包博物馆",
+          "title": "一万年历史\n三大展厅",
+          "subtitle": "从古老的谷物到未来的美食",
+          "cta": "购票"
+        }
+      ]
+    },
+    "about": {
+      "eyebrow": "关于空间",
+      "title": "Zerno 让每个瞬间融入更大的故事",
+      "lead": "我们将博物馆、餐厅、工作坊与会议厅聚集于一处,把平凡的一天变成一段小旅行。",
+      "p1": "我们的空间受到最古老的生命象征 — 谷物 — 的启发。这是关于劳作、耐心,以及连接几代人的日常仪式之美的故事。",
+      "p2": "我们欢迎热爱美食、活态文化与真实故事的人。为面包而来,为对话留下。",
+      "stats": [
+        { "value": "3", "label": "博物馆展厅" },
+        { "value": "60+", "label": "菜单菜品" },
+        { "value": "12", "label": "每月工作坊" },
+        { "value": "250", "label": "会议厅座位" }
+      ]
+    },
+    "directions": {
+      "eyebrow": "方向",
+      "title": "四个世界\n一个屋檐",
+      "items": [
+        {
+          "key": "museum",
+          "title": "博物馆",
+          "desc": "关于面包、文化与未来饮食的三个展厅",
+          "cta": "查看展厅"
+        },
+        {
+          "key": "restaurant",
+          "title": "餐厅",
+          "desc": "以谷物为主角的主厨料理",
+          "cta": "查看菜单"
+        },
+        {
+          "key": "workshops",
+          "title": "工作坊",
+          "desc": "烘焙、陶艺、艺术与烹饪",
+          "cta": "报名"
+        },
+        {
+          "key": "conference",
+          "title": "会议厅",
+          "desc": "可容纳250位宾客的活动空间",
+          "cta": "预订"
+        }
+      ]
+    },
+    "events": {
+      "eyebrow": "活动",
+      "title": "近期活动",
+      "cta": "全部活动"
+    },
+    "reviews": {
+      "eyebrow": "评价",
+      "title": "他们这样说"
+    },
+    "contact": {
+      "eyebrow": "联系",
+      "title": "留言给我们",
+      "lead": "留下消息,我们会回电为您挑选合适的空间、菜品或工作坊。",
+      "namePlaceholder": "您的称呼",
+      "phonePlaceholder": "+7 (___) ___-__-__",
+      "emailPlaceholder": "you@example.com",
+      "commentPlaceholder": "请告诉我们您的需求",
+      "submit": "发送请求"
+    }
+  },
+  "museum": {
+    "meta": {
+      "title": "博物馆 — Zerno",
+      "description": "关于面包、谷物文化与未来饮食的三个展厅"
+    },
+    "hero": {
+      "eyebrow": "博物馆",
+      "title": "可以\n品尝的故事",
+      "lead": "三个展厅、互动展陈与原创语音导览,让参观变成一次穿越千年的旅程。"
+    },
+    "info": {
+      "hours": "周二至周日 11:00 — 21:00",
+      "closed": "周一闭馆",
+      "duration": "平均参观时间:1.5 小时"
+    },
+    "hallsTitle": "展厅",
+    "ticketTitle": "购买门票",
+    "ticketLead": "选择日期与门票数量,我们将电子票发送至您的邮箱。",
+    "ticketType": "门票类型",
+    "adult": "成人",
+    "child": "儿童 (6–16 岁)",
+    "family": "家庭 (2 成人 + 2 儿童)",
+    "ticketSubmit": "支付并获取电子票"
+  },
+  "restaurant": {
+    "meta": {
+      "title": "餐厅 — Zerno",
+      "description": "南乌拉尔本地食材主厨料理"
+    },
+    "hero": {
+      "eyebrow": "餐厅",
+      "title": "诚实而有\n个性的料理",
+      "lead": "主厨安德烈·科罗特科夫围绕谷物、面包与当地农户的时令食材设计菜单。"
+    },
+    "menu": {
+      "title": "菜单",
+      "categories": {
+        "breakfast": "早餐",
+        "mains": "主菜",
+        "desserts": "甜点",
+        "drinks": "饮品"
+      }
+    },
+    "reservation": {
+      "title": "预订餐桌",
+      "lead": "预订时间后我们为您保留 15 分钟。",
+      "datePlaceholder": "选择日期",
+      "timePlaceholder": "选择时间",
+      "guestsPlaceholder": "就餐人数",
+      "submit": "预订"
+    },
+    "delivery": {
+      "title": "外送",
+      "lead": "车里雅宾斯克市内 60 分钟送达。",
+      "addressPlaceholder": "送餐地址",
+      "submit": "下单"
+    }
+  },
+  "workshops": {
+    "meta": {
+      "title": "工作坊 — Zerno",
+      "description": "烘焙、陶艺、艺术与烹饪"
+    },
+    "hero": {
+      "eyebrow": "工作坊",
+      "title": "亲手制作,\n用心生活",
+      "lead": "三间宽敞的工作室、经验丰富的导师,以及让人想要创造的氛围。"
+    },
+    "upcoming": "近期课程",
+    "signUp": "报名",
+    "level": "级别",
+    "levels": {
+      "beginner": "初级",
+      "intermediate": "中级",
+      "advanced": "高级",
+      "all": "任意级别"
+    }
+  },
+  "conference": {
+    "meta": {
+      "title": "会议厅 — Zerno",
+      "description": "可容纳250位宾客的活动空间"
+    },
+    "hero": {
+      "eyebrow": "会议厅",
+      "title": "值得铭记\n的活动",
+      "lead": "可容纳 250 位宾客的可变空间:会议、发布、婚礼与私密晚宴。"
+    },
+    "features": [
+      { "title": "多达 250 位宾客", "desc": "会议座位;宴会 180 席" },
+      { "title": "8×4 米 LED 屏", "desc": "专业灯光与 7.1 声道" },
+      { "title": "餐厅自有餐饮", "desc": "为任何形式提供定制菜单" },
+      { "title": "活动协调员", "desc": "从策划到咖啡茶歇" }
+    ],
+    "bookingTitle": "预订会场",
+    "bookingLead": "提交申请,经理将在一小时内回电。",
+    "eventType": "活动类型",
+    "eventTypes": {
+      "conference": "会议",
+      "wedding": "婚礼",
+      "presentation": "发布会",
+      "private": "私人活动",
+      "other": "其他"
+    }
+  },
+  "events": {
+    "meta": {
+      "title": "活动 — Zerno",
+      "description": "Zerno 创意空间近期活动"
+    },
+    "hero": {
+      "eyebrow": "活动",
+      "title": "本月\n精彩活动",
+      "lead": "音乐会、讲座、主厨晚宴与首演。"
+    },
+    "filter": {
+      "all": "全部",
+      "concert": "音乐会",
+      "lecture": "讲座",
+      "dinner": "晚宴",
+      "exhibition": "展览"
+    }
+  },
+  "about": {
+    "meta": {
+      "title": "关于 — Zerno",
+      "description": "Zerno 创意空间的故事与团队"
+    },
+    "hero": {
+      "eyebrow": "关于我们",
+      "title": "从一粒\n谷物开始",
+      "lead": "Zerno 于 2024 年在一座 19 世纪面粉厂旧址开业。"
+    },
+    "mission": {
+      "title": "使命",
+      "text": "把人们带回简单而重要的仪式:面包、食物、手艺与真诚对话。"
+    },
+    "values": [
+      { "title": "诚实", "desc": "本地食材、透明溯源、开放厨房。" },
+      { "title": "匠心", "desc": "每一个细节都由热爱手艺的专业人士亲手完成。" },
+      { "title": "尊重", "desc": "尊重传统、宾客和滋养我们的自然。" }
+    ],
+    "team": "团队"
+  },
+  "contacts": {
+    "meta": {
+      "title": "联系 — Zerno",
+      "description": "如何找到并联系我们"
+    },
+    "hero": {
+      "eyebrow": "联系",
+      "title": "如何\n找到我们",
+      "lead": "我们位于车里雅宾斯克市中心,距基洛夫卡 5 分钟。"
+    },
+    "addressLabel": "地址",
+    "hoursLabel": "营业时间",
+    "phoneLabel": "电话",
+    "emailLabel": "邮箱",
+    "socialLabel": "社交平台",
+    "getThere": "如何到达",
+    "byCar": "自驾:备有宾客停车场。",
+    "byPublic": "公共交通:革命广场站。"
+  },
+  "account": {
+    "meta": {
+      "title": "账户 — Zerno",
+      "description": "您的门票、预订与积分"
+    },
+    "hero": {
+      "title": "个人账户",
+      "lead": "登录后查看预订、门票与积分。"
+    },
+    "login": "登录",
+    "register": "注册",
+    "loginByPhone": "手机号登录",
+    "sendCode": "获取验证码",
+    "tabs": {
+      "bookings": "预订",
+      "tickets": "门票",
+      "bonuses": "积分",
+      "profile": "资料"
+    },
+    "bonusHint": "凭借到访累积积分,兑换晚餐、门票与工作坊。"
+  },
+  "locales": {
+    "ru": "Русский",
+    "en": "English",
+    "zh": "中文"
+  }
+}

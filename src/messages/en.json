@@ -1,0 +1,334 @@
+{
+  "common": {
+    "brand": "Zerno",
+    "tagline": "Creative space",
+    "city": "Chelyabinsk",
+    "more": "Learn more",
+    "book": "Book",
+    "order": "Order",
+    "buy": "Buy ticket",
+    "submit": "Submit",
+    "send": "Send",
+    "readMore": "Read more",
+    "viewAll": "View all",
+    "loading": "Loading…",
+    "success": "Request sent",
+    "successDesc": "We will contact you shortly",
+    "close": "Close",
+    "search": "Search",
+    "share": "Share",
+    "perPerson": "per person",
+    "from": "from",
+    "duration": "Duration",
+    "price": "Price",
+    "date": "Date",
+    "time": "Time",
+    "place": "Place",
+    "guests": "Guests",
+    "name": "Name",
+    "phone": "Phone",
+    "email": "E-mail",
+    "comment": "Comment",
+    "required": "Required field",
+    "invalidEmail": "Invalid e-mail",
+    "invalidPhone": "Invalid phone"
+  },
+  "nav": {
+    "home": "Home",
+    "museum": "Museum",
+    "restaurant": "Restaurant",
+    "workshops": "Workshops",
+    "conference": "Conference hall",
+    "events": "Events",
+    "about": "About",
+    "contacts": "Contacts",
+    "account": "Account"
+  },
+  "footer": {
+    "about": "A creative space where the story of grain meets modern culture, cuisine and art.",
+    "address": "88 Kirova St., Chelyabinsk",
+    "hours": "Daily, 10:00 — 23:00",
+    "rights": "© 2026 Zerno. All rights reserved.",
+    "subscribeTitle": "Subscribe to our newsletter",
+    "subscribePlaceholder": "Your e-mail",
+    "subscribe": "Subscribe",
+    "navigation": "Navigation",
+    "contactsTitle": "Contacts",
+    "follow": "Follow us"
+  },
+  "home": {
+    "hero": {
+      "slides": [
+        {
+          "eyebrow": "A space of taste and meaning",
+          "title": "Zerno —\nwhere culture lives",
+          "subtitle": "A museum, a restaurant and workshops under one roof in the heart of Chelyabinsk",
+          "cta": "Explore"
+        },
+        {
+          "eyebrow": "Restaurant",
+          "title": "The taste\nof honest bread",
+          "subtitle": "Chef-driven cuisine built on local produce of the South Urals",
+          "cta": "Book a table"
+        },
+        {
+          "eyebrow": "Museum of bread",
+          "title": "10,000 years\nin three halls",
+          "subtitle": "From ancient grains to the gastronomy of tomorrow",
+          "cta": "Buy ticket"
+        }
+      ]
+    },
+    "about": {
+      "eyebrow": "About the space",
+      "title": "Zerno is a place where every moment becomes part of a bigger story",
+      "lead": "Under one roof we gathered a museum, a restaurant, workshops and a conference hall to turn an ordinary day into a short journey.",
+      "p1": "Our space is inspired by the oldest symbol of life — the grain. It is a story of work, patience and the beauty of daily rituals that connect generations.",
+      "p2": "We are open to those who love good food, living culture and real stories. Come in for bread, stay for the conversation.",
+      "stats": [
+        { "value": "3", "label": "museum halls" },
+        { "value": "60+", "label": "menu items" },
+        { "value": "12", "label": "workshops a month" },
+        { "value": "250", "label": "conference seats" }
+      ]
+    },
+    "directions": {
+      "eyebrow": "Directions",
+      "title": "Four worlds\nunder one roof",
+      "items": [
+        {
+          "key": "museum",
+          "title": "Museum",
+          "desc": "Three halls on bread, culture and the future of food",
+          "cta": "See the halls"
+        },
+        {
+          "key": "restaurant",
+          "title": "Restaurant",
+          "desc": "Chef-driven cuisine with grain in the leading role",
+          "cta": "Open the menu"
+        },
+        {
+          "key": "workshops",
+          "title": "Workshops",
+          "desc": "Baking, ceramics, art and cooking",
+          "cta": "Sign up"
+        },
+        {
+          "key": "conference",
+          "title": "Conference hall",
+          "desc": "A venue for events of up to 250 guests",
+          "cta": "Book"
+        }
+      ]
+    },
+    "events": {
+      "eyebrow": "Events",
+      "title": "Coming up soon",
+      "cta": "All events"
+    },
+    "reviews": {
+      "eyebrow": "Reviews",
+      "title": "What people say"
+    },
+    "contact": {
+      "eyebrow": "Get in touch",
+      "title": "Write to us",
+      "lead": "Leave a message — we will call back and help pick a room, a dish or a workshop.",
+      "namePlaceholder": "Your name",
+      "phonePlaceholder": "+7 (___) ___-__-__",
+      "emailPlaceholder": "you@example.com",
+      "commentPlaceholder": "Tell us how we can help",
+      "submit": "Send request"
+    }
+  },
+  "museum": {
+    "meta": {
+      "title": "Museum — Zerno",
+      "description": "Three halls on bread, grain culture and the future of food"
+    },
+    "hero": {
+      "eyebrow": "Museum",
+      "title": "A story you can\ntaste with your tongue",
+      "lead": "Three halls, interactive exhibitions and an original audio guide turn a visit into a journey through millennia."
+    },
+    "info": {
+      "hours": "Tue — Sun: 11:00 — 21:00",
+      "closed": "Closed on Mondays",
+      "duration": "Average visit: 1.5 hours"
+    },
+    "hallsTitle": "The halls",
+    "ticketTitle": "Buy a ticket",
+    "ticketLead": "Pick a date and a number of tickets — we will e-mail the e-ticket.",
+    "ticketType": "Ticket type",
+    "adult": "Adult",
+    "child": "Child (6–16)",
+    "family": "Family (2 adults + 2 children)",
+    "ticketSubmit": "Pay and get e-ticket"
+  },
+  "restaurant": {
+    "meta": {
+      "title": "Restaurant — Zerno",
+      "description": "Chef-driven cuisine built on local produce"
+    },
+    "hero": {
+      "eyebrow": "Restaurant",
+      "title": "Honest food\nwith character",
+      "lead": "Chef Andrey Korotkov builds the menu around grain, bread and seasonal produce from regional farmers."
+    },
+    "menu": {
+      "title": "Menu",
+      "categories": {
+        "breakfast": "Breakfast",
+        "mains": "Mains",
+        "desserts": "Desserts",
+        "drinks": "Drinks"
+      }
+    },
+    "reservation": {
+      "title": "Book a table",
+      "lead": "We keep your table for 15 minutes after the booking time.",
+      "datePlaceholder": "Choose a date",
+      "timePlaceholder": "Choose a time",
+      "guestsPlaceholder": "Number of guests",
+      "submit": "Book"
+    },
+    "delivery": {
+      "title": "Delivery",
+      "lead": "We deliver bread and ready meals across Chelyabinsk within 60 minutes.",
+      "addressPlaceholder": "Delivery address",
+      "submit": "Place order"
+    }
+  },
+  "workshops": {
+    "meta": {
+      "title": "Workshops — Zerno",
+      "description": "Baking, ceramics, art and cooking"
+    },
+    "hero": {
+      "eyebrow": "Workshops",
+      "title": "Made by hand,\nlived with heart",
+      "lead": "Three spacious studios, expert mentors and an atmosphere that makes you want to create."
+    },
+    "upcoming": "Upcoming classes",
+    "signUp": "Sign up",
+    "level": "Level",
+    "levels": {
+      "beginner": "Beginner",
+      "intermediate": "Intermediate",
+      "advanced": "Advanced",
+      "all": "All levels"
+    }
+  },
+  "conference": {
+    "meta": {
+      "title": "Conference hall — Zerno",
+      "description": "A venue for events of up to 250 guests"
+    },
+    "hero": {
+      "eyebrow": "Conference hall",
+      "title": "An event\nworth remembering",
+      "lead": "A transformable space for 250 guests: conferences, presentations, weddings and intimate dinners."
+    },
+    "features": [
+      { "title": "Up to 250 guests", "desc": "Conference seating; 180 — banquet" },
+      { "title": "LED screen 8×4 m", "desc": "Pro lighting and 7.1 sound" },
+      { "title": "In-house catering", "desc": "A custom menu for any format" },
+      { "title": "Event coordinator", "desc": "From brief to coffee break" }
+    ],
+    "bookingTitle": "Book the hall",
+    "bookingLead": "Leave a request — a manager will call you back within an hour.",
+    "eventType": "Event type",
+    "eventTypes": {
+      "conference": "Conference",
+      "wedding": "Wedding",
+      "presentation": "Presentation",
+      "private": "Private event",
+      "other": "Other"
+    }
+  },
+  "events": {
+    "meta": {
+      "title": "Events — Zerno",
+      "description": "Upcoming events at Zerno creative space"
+    },
+    "hero": {
+      "eyebrow": "Events",
+      "title": "What's on\nthis month",
+      "lead": "Concerts, talks, chef's dinners and premieres."
+    },
+    "filter": {
+      "all": "All",
+      "concert": "Concerts",
+      "lecture": "Talks",
+      "dinner": "Dinners",
+      "exhibition": "Exhibitions"
+    }
+  },
+  "about": {
+    "meta": {
+      "title": "About — Zerno",
+      "description": "The story and the team behind Zerno"
+    },
+    "hero": {
+      "eyebrow": "About",
+      "title": "A story\nthat begins with a grain",
+      "lead": "Zerno opened in 2024 in a former 19th-century flour mill."
+    },
+    "mission": {
+      "title": "Mission",
+      "text": "Bring people back to simple, important rituals: bread, food, craft and real conversation."
+    },
+    "values": [
+      { "title": "Honesty", "desc": "Local produce, transparent sourcing, open kitchen." },
+      { "title": "Craft", "desc": "Every detail is made by hand by professionals who love their craft." },
+      { "title": "Respect", "desc": "For traditions, for our guests and for the nature that feeds us." }
+    ],
+    "team": "Team"
+  },
+  "contacts": {
+    "meta": {
+      "title": "Contacts — Zerno",
+      "description": "How to find and reach us"
+    },
+    "hero": {
+      "eyebrow": "Contacts",
+      "title": "How to find us",
+      "lead": "We are in the heart of Chelyabinsk, five minutes from Kirovka."
+    },
+    "addressLabel": "Address",
+    "hoursLabel": "Opening hours",
+    "phoneLabel": "Phone",
+    "emailLabel": "E-mail",
+    "socialLabel": "Socials",
+    "getThere": "How to get there",
+    "byCar": "By car: guarded parking for guests.",
+    "byPublic": "Public transport: Revolution Square stop."
+  },
+  "account": {
+    "meta": {
+      "title": "Account — Zerno",
+      "description": "Your tickets, reservations and bonuses"
+    },
+    "hero": {
+      "title": "Personal account",
+      "lead": "Log in to see reservations, tickets and bonuses."
+    },
+    "login": "Log in",
+    "register": "Register",
+    "loginByPhone": "Log in by phone",
+    "sendCode": "Get code",
+    "tabs": {
+      "bookings": "Bookings",
+      "tickets": "Tickets",
+      "bonuses": "Bonuses",
+      "profile": "Profile"
+    },
+    "bonusHint": "Earn points for visits and exchange them for dinners, tickets and workshops."
+  },
+  "locales": {
+    "ru": "Русский",
+    "en": "English",
+    "zh": "中文"
+  }
+}
